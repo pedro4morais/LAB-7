@@ -30,6 +30,7 @@ void displayBoard(char board[][SIZE]) {
 }
 // Precondition: The board is initialized.
 // Postcondition: Places the ship and returns true if it fits.
+// I use this function to check if the ship can be placed on the board.
 bool placeShip(char board[][SIZE], int x, int y, int length, int dir) {
     if (x < 0 || x >= SIZE || y < 0 || y >= SIZE)
         return false;
@@ -54,6 +55,7 @@ bool placeShip(char board[][SIZE], int x, int y, int length, int dir) {
 }
 // Precondition: The board is empty.
 // Postcondition: Five ships are placed.
+// Here I create two arrays to store the names and sizes of my ships.
 void setupShips(char board[][SIZE], bool computer) {
     int lengths[5] = { 5, 4, 3, 3, 2 };
     string names[5] = { "Carrier", "Battleship", "Cruiser", "Submarine", "Destroyer" };
@@ -82,6 +84,7 @@ void setupShips(char board[][SIZE], bool computer) {
 }
 // Precondition: Both boards are initialized.
 // Postcondition: Returns 1 for a hit or 0 for a miss.
+//I use this function to control the attacks for the user and the computer.
 int fire(char target[][SIZE], char guess[][SIZE], bool computer) {
     int x = 0, y = 0;
     if (!computer)
@@ -119,6 +122,7 @@ int fire(char target[][SIZE], char guess[][SIZE], bool computer) {
 }
 // Precondition: A new game starts.
 // Postcondition: Returns true if the user wins.
+// Here I create four two-dimensional arrays to store the ships and the attacks.
 bool playGame() {
     char userShips[SIZE][SIZE], userGuess[SIZE][SIZE];
     char computerShips[SIZE][SIZE], computerGuess[SIZE][SIZE];
@@ -171,3 +175,4 @@ int main() {
     } while (again == 'Y' || again == 'y');
     return 0;
 }
+//Here I initialize my random number generator and create variables to store wins and losses.
