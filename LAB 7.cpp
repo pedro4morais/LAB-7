@@ -7,6 +7,7 @@ using namespace std;
 const int SIZE = 10;
 // Precondition: The board exists.
 // Postcondition: The board is filled with water.
+// My first function fills the board with water. I use two for loops, one for the rows and one for the columns.
 void setupBoard(char board[][SIZE]) {
     for (int y = 0; y < SIZE; y++)
         for (int x = 0; x < SIZE; x++)
@@ -14,6 +15,7 @@ void setupBoard(char board[][SIZE]) {
 }
 // Precondition: The board is initialized.
 // Postcondition: The board is displayed.
+// My second function displays the board. I use setw to organize my output and for loops to display the rows and columns.
 void displayBoard(char board[][SIZE]) {
     cout << setw(3) << "X";
     for (int x = 1; x <= SIZE; x++)
