@@ -1,3 +1,7 @@
+// Name: Pedro Henrique Saiki De Morais
+// Course: CIS-162 - Computer Science
+// Instructor: David Busch
+// Assignment: Lab 7 - Battleship
 #include <iostream>
 #include <iomanip>
 #include <cstdlib>
@@ -175,4 +179,3 @@ int main() {
     } while (again == 'Y' || again == 'y');
     return 0;
 }
-//Here I initialize my random number generator and create variables to store wins and losses.
